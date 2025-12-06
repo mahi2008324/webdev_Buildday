@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Copy-Paste Tool</title>
+
+  <style>
+    
+  </style>
+  <link href="style2.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <div class="card">
+    <h2 class="title">Copy–Paste Helper</h2>
+    <p class="subtitle">Type, copy to clipboard, and paste it back using the Clipboard API.</p>
+
+    <label for="box">Your text</label>
+    <textarea id="box" placeholder="Type something here..."></textarea>
+
+    <div class="buttons">
+      <button class="btn-copy" onclick="copyText()">📋 Copy</button>
+      <button class="btn-paste" onclick="pasteText()">📥 Paste</button>
+    </div>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="script2.js"></script>
+
+</body>
+</html>
